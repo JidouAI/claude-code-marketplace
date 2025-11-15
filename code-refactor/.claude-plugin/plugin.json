@@ -1,0 +1,8 @@
+{
+  "name": "code-refactor",
+  "description": "A plugin to refactor current codebase",
+  "version": "1.0.0",
+  "author": {
+    "name": "Steven Shen"
+  }
+}

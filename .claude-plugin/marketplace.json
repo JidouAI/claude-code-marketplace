@@ -1,0 +1,13 @@
+{
+  "name": "Jidou-own-marketplace",
+  "owner": {
+    "name": "Jidou AI Co. Ltd."
+  },
+  "plugins": [
+    {
+      "name": "code-refactor",
+      "source": "./code-refactor",
+      "description": "Code refactor plugin for Claude Code"
+    }
+  ]
+}
